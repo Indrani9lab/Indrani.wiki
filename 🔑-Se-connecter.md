@@ -1,11 +1,12 @@
 # 🔑 Se connecter
 
-## Étapes pour rejoindre le serveur
+## Étapes de connexion :
 
-1. Télécharger **FiveM**
-2. Rejoindre le Discord
-3. Lire le règlement
-4. Lancer FiveM et rechercher le nom du serveur
-5. Se connecter avec Steam
+1. Installer FiveM
+2. Lancer Steam
+3. Rejoindre notre Discord et lire les règles
+4. Lancer FiveM
+5. Chercher le serveur "Tropicity VI"
+6. Jouer !
 
-> Pour toute question, rendez-vous dans le salon #support-du-serveur sur Discord.
+💡 En cas de problème, direction le #support sur Discord.
