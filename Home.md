@@ -2,9 +2,9 @@
 
 # 🏠 Accueil
 
-Bienvenue sur le Wiki du serveur **FiveM [Nom de ton serveur]** !
+Bienvenue sur le Wiki du serveur **FiveM Tropicity VI** !
 
-🎮 [Nom du serveur] est un serveur **Rôle Play** basé sur GTA V FiveM. Notre objectif est de proposer une expérience RP immersive, structurée et fun pour tous les joueurs.
+🎮 FiveM Tropicity VI est un serveur **Rôle Play** basé sur GTA V FiveM. Notre objectif est de proposer une expérience RP immersive, structurée et fun pour tous les joueurs.
 
 Ce wiki a pour but de vous accompagner dans vos premiers pas, répondre à vos questions et vous guider dans vos aventures.
 
@@ -12,8 +12,8 @@ Ce wiki a pour but de vous accompagner dans vos premiers pas, répondre à vos q
 
 ## 🔗 Nos liens
 
-📌 **Discord principal** : [https://discord.gg/TONDISCORD](https://discord.gg/TONDISCORD)  
-💰 **Boutique** : [https://tonserveur.tebex.io/](https://tonserveur.tebex.io/)
+📌 **Discord principal** :   
+💰 **Boutique** : 
 
 ---
 
@@ -31,4 +31,4 @@ Ce wiki a pour but de vous accompagner dans vos premiers pas, répondre à vos q
 
 
 ## 🔗 Liens utiles
-- [Site officiel](https://exemple.com)
+- 
